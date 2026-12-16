@@ -990,7 +990,7 @@ export const products: Product[] = [
     description: 'Pistachio cookie.',
     price: 75,
     image: '/cookies/pistachio.webp',
-        calories: 0,
+        calories: 145,
 
   },
   {
